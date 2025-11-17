@@ -1,0 +1,99 @@
+/*Header of the page*/
+#global-header {
+  height: 6rem;
+  width: auto;
+  display: block;
+  align-content: end;
+  z-index: 100;
+}
+
+#global-header-container {
+  height: 3rem;
+  width: inherit;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 0.5rem;
+}
+
+#global-header-start,
+#global-header-center,
+#global-header-end {
+  width: 10rem;
+  min-width: max-content;
+  height: inherit;
+  padding: 0rem 0.25rem;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#global-header-start {
+  justify-self: flex-start;
+  color: var(--main-font-color);
+}
+
+#global-header-start:hover {
+  cursor: default;
+}
+
+#global-header-center {
+  justify-self: center;
+}
+
+#global-header-center nav button {
+  height: inherit;
+  width: auto;
+  position: relative;
+  padding: 1rem;
+  margin: 0rem 0.5rem;
+  display: inline-block;
+  color: var(--secundary-font-color);
+  background-color: transparent;
+  border: none;
+  text-decoration: none;
+}
+
+#global-header-center nav button:hover {
+  color: var(--main-font-color);
+}
+
+#global-header-center nav button a {
+  padding: inherit;
+}
+
+#global-header-end {
+  justify-self: flex-end;
+}
+
+#global-header-end div button {
+  height: inherit;
+  width: auto;
+  position: relative;
+  padding: 0.4rem;
+  margin: 0rem 0.25rem;
+  display: inline-block;
+  color: var(--main-font-color);
+  background-color: var(--secundary-font-color);
+  border: none;
+  border-radius: 50%;
+}
+
+#global-header-end div button:hover {
+  border: 2px solid white;
+}
+
+#global-header-end div button i {
+  padding: 2px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/*Classes*/
+.font-logo {
+  color: inherit;
+  font-size: 1.5rem;
+  font-weight: bold;
+}

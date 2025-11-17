@@ -1,0 +1,186 @@
+/*Contents of the Technology page*/
+img {
+  border: 1px solid rgba(125, 125, 125, 1);
+  border-radius: 10px;
+}
+
+#technology-banner {
+  height: auto;
+  width: inherit;
+  display: block;
+  position: relative;
+  margin-top: 1rem;
+}
+
+#technology-banner-img {
+  height: auto;
+  width: 100%;
+  display: block;
+  position: relative;
+  object-fit: contain;
+}
+
+#technology-banner-title {
+  height: auto;
+  width: fit-content;
+  display: inline-block;
+  position: absolute;
+  left: 0;
+  top: 0;
+  margin: 2rem 0rem 0rem 8rem;
+}
+
+#content-container-start {
+  height: auto;
+  width: 100%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#intro-text {
+  width: inherit;
+  height: auto;
+  padding: 2rem;
+  margin-top: 2rem;
+  display: block;
+}
+
+#intro-text div.font-normal {
+  width: 150ch;
+  margin-top: 0.5rem;
+}
+
+#intro-onstar {
+  height: auto;
+  width: 100%;
+  margin-top: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#intro-onstar-img {
+  height: auto;
+  width: 40%;
+  margin-right: 2rem;
+  display: inline-block;
+  position: relative;
+  object-fit: contain;
+}
+
+#intro-onstar-text {
+  height: auto;
+  width: 50%;
+  display: inline-block;
+  position: relative;
+}
+
+#intro-onstar-text div.font-normal {
+  margin: 1rem 0rem;
+}
+
+#content-container-center {
+  height: auto;
+  width: 100%;
+  position: relative;
+}
+
+#content-container-center-text {
+  width: inherit;
+  height: auto;
+  padding: 2rem;
+  margin-top: 2rem;
+  display: block;
+}
+
+#content-container-center-text div.font-normal {
+  height: auto;
+  width: 150ch;
+}
+
+#content-container-center-grid {
+  height: auto;
+  width: 100%;
+  padding: 0rem 2rem;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  row-gap: 2rem 1rem;
+}
+
+#content-container-center-grid div.grid-item {
+  height: auto;
+  max-width: 90%;
+  margin-top: 2rem;
+  justify-self: center;
+}
+
+div.grid-item img,
+div.grid-item div.font-large,
+div.grid-item div.font-normal {
+  margin-bottom: 0.5rem;
+}
+
+#content-container-center-grid div.grid-item img {
+  height: auto;
+  width: 100%;
+}
+
+#content-container-end {
+  height: auto;
+  width: 100%;
+  margin-top: 4rem;
+  padding-bottom: 4rem;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#content-container-end img {
+  height: auto;
+  width: 40%;
+  margin-right: 2rem;
+  display: inline-block;
+  position: relative;
+  object-fit: contain;
+}
+
+#content-container-end-text {
+  height: auto;
+  width: 50%;
+  display: inline-block;
+  position: relative;
+}
+
+#content-container-end-text div.font-normal {
+  margin: 1rem 0rem;
+}
+
+/*Classes*/
+.styled-button {
+  height: fit-content;
+  width: auto;
+  padding: 0.3rem 0.5rem;
+  color: dodgerblue;
+  background-color: transparent;
+  border: 2px solid dodgerblue;
+  border-radius: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.styled-button:hover {
+  text-decoration: underline;
+  background-color: white;
+}
+
+.styled-button i {
+  margin-left: 0.5rem;
+}

@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0"
+    />
+    <title>Chevrolet</title>
+    <link
+      href="/css/styles.css"
+      type="text/css"
+      rel="stylesheet"
+    />
+    <link
+      href="/css/styles-header.css"
+      type="text/css"
+      rel="stylesheet"
+    />
+    <link
+      href="/css/styles-index.css"
+      type="text/css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <script src="/js/actions.js"></script>
+  </head>
+  <body>
+    <div id="body-container">
+      <!--Header website-->
+      <div id="global-header">
+        <header id="global-header-container">
+          <div
+            id="global-header-start"
+            class="font-logo"
+          >
+            Chevrolet<span class="accent">.</span>
+          </div>
+          <div id="global-header-center">
+            <nav>
+              <button class="font-normal">
+                <a href="index.html">Cars</a>
+              </button>
+              <button class="font-normal">
+                <a href="history.html">History</a>
+              </button>
+              <button class="font-normal">
+                <a href="technology.html">Technology</a>
+              </button>
+              <button class="font-normal">
+                <a href="production.html">Production</a>
+              </button>
+              <button class="font-normal">
+                <a href="reviews.html">Reviews</a>
+              </button>
+            </nav>
+          </div>
+          <div id="global-header-end">
+            <div>
+              <button>
+                <a href="https://www.facebook.com/">
+                  <i class="bi bi-facebook"></i>
+                </a>
+              </button>
+              <button>
+                <a href="https://x.com/">
+                  <i class="bi bi-twitter-x"></i>
+                </a>
+              </button>
+              <button>
+                <a href="https://www.google.com/">
+                  <i class="bi bi-google"></i>
+                </a>
+              </button>
+            </div>
+          </div>
+        </header>
+      </div>
+      <!--Content container of current webpage-->
+      <div id="content-container">
+        <div id="content-container-container">
+          <div id="content-container-start">
+            <div id="text-wrapper">
+              <div class="font-title">
+                <span class="accent">Chevrolet</span><br />Camaro
+              </div>
+              <div class="font-small">
+                It is a long established fact that a set reader will get
+                distracted by the readable content of a page when looking at its
+                layout technology.
+              </div>
+              <button class="font-normal">
+                <a href="https://www.chevrolet.com/vehicles">
+                  Discover<i class="bi bi-arrow-right-circle-fill"></i>
+                </a>
+              </button>
+              <div id="text-wrapper-hero">
+                <dl>
+                  <dt class="font-normal">Production</dt>
+                  <dd class="font-normal font-bold">1966-2019</dd>
+                </dl>
+                <dl>
+                  <dt class="font-normal">Designer</dt>
+                  <dd class="font-normal font-bold">George Angersbach</dd>
+                </dl>
+              </div>
+            </div>
+          </div>
+          <div id="content-container-end">
+            <img
+              id="content-container-img"
+              src="https://file.kelleybluebookimages.com/kbb/base/evox/CP/52931/2024-Chevrolet-Camaro-front_52931_032_1809x693_GCF_cropped.png"
+              alt="Chevrolet Camaro"
+            />
+            <ul id="content-container-img-buttons">
+              <li>
+                <button
+                  class="font-normal"
+                  onclick="changePicture(0)"
+                >
+                  1
+                </button>
+              </li>
+              <li>
+                <button
+                  class="font-normal"
+                  onclick="changePicture(1)"
+                >
+                  2
+                </button>
+              </li>
+              <li>
+                <button
+                  class="font-normal"
+                  onclick="changePicture(2)"
+                >
+                  3
+                </button>
+              </li>
+              <li>
+                <button
+                  class="font-normal"
+                  onclick="changePicture(3)"
+                >
+                  4
+                </button>
+              </li>
+              <li>
+                <button
+                  class="font-normal"
+                  onclick="changePicture(4)"
+                >
+                  5
+                </button>
+              </li>
+              <li>
+                <div>
+                  <button>
+                    <i
+                      class="bi bi-caret-left"
+                      onclick="prevPicture()"
+                    ></i>
+                  </button>
+                  <button>
+                    <i
+                      class="bi bi-caret-right"
+                      onclick="nextPicture()"
+                    ></i>
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>

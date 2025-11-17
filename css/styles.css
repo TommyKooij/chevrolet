@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: max-content;
+  min-width: fit-content;
+}
+
+button:hover {
+  cursor: pointer;
+}
+
+a {
+  color: inherit;
+  font-style: normal;
+  text-decoration: none;
+}
+
+:root {
+  font-size: 18px;
+  font-family: Arial, Helvetica, sans-serif;
+  --main-font-color: white;
+  --secundary-font-color: rgba(255, 255, 255, 0.5);
+  --main-accent-color: crimson;
+  --main-background-color: darkslateblue;
+  --secundary-background-color: orange;
+}
+
+/*IDs*/
+#body-container {
+  height: inherit;
+  min-height: max-content;
+  width: 100%;
+  min-width: fit-content;
+  display: block;
+  background-image: linear-gradient(
+    140deg,
+    var(--main-background-color) 55%,
+    var(--secundary-background-color) 55%,
+    var(--secundary-background-color) 62%,
+    var(--main-background-color) 62%,
+    var(--main-background-color) 65%,
+    var(--secundary-background-color) 65%,
+    var(--secundary-background-color) 72%,
+    var(--main-background-color) 72%
+  );
+}
+
+/*Classes*/
+.accent {
+  color: var(--main-accent-color);
+}
+
+.bi {
+  font-size: 1.3rem;
+}
+
+.font-normal {
+  color: var(--main-font-color);
+  font-size: 1rem;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.font-large {
+  color: var(--main-font-color);
+  font-size: 3rem;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.font-bold {
+  color: var(--main-font-color);
+  font-size: inherit;
+  font-weight: bold;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.font-small {
+  color: var(--main-font-color);
+  font-size: 0.9rem;
+  font-weight: normal;
+  font-style: normal;
+  text-decoration: none;
+}
+
+.font-title {
+  color: var(--main-font-color);
+  font-size: 5rem;
+  font-weight: bolder;
+  font-style: normal;
+  text-decoration: none;
+}
