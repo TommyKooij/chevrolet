@@ -1,99 +1,154 @@
-/*Header of the page*/
-#global-header {
+/* =========================
+   HEADER WRAPPER
+========================= */
+
+.header {
   height: 6rem;
-  width: auto;
-  display: block;
-  align-content: end;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: space-between;
+
+  padding: 0 2rem;
+
+  position: sticky;
+
+  top: 0;
+
   z-index: 100;
+
+  background: rgba(0, 0, 0, 0.2);
+
+  backdrop-filter: blur(10px);
 }
 
-#global-header-container {
-  height: 3rem;
-  width: inherit;
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
-  padding: 0.5rem;
-}
+/* =========================
+   LOGO
+========================= */
 
-#global-header-start,
-#global-header-center,
-#global-header-end {
-  width: 10rem;
-  min-width: max-content;
-  height: inherit;
-  padding: 0rem 0.25rem;
-  display: inline-flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
-}
-
-#global-header-start {
-  justify-self: flex-start;
-  color: var(--main-font-color);
-}
-
-#global-header-start:hover {
-  cursor: default;
-}
-
-#global-header-center {
-  justify-self: center;
-}
-
-#global-header-center nav button {
-  height: inherit;
-  width: auto;
-  position: relative;
-  padding: 1rem;
-  margin: 0rem 0.5rem;
-  display: inline-block;
-  color: var(--secundary-font-color);
-  background-color: transparent;
-  border: none;
-  text-decoration: none;
-}
-
-#global-header-center nav button:hover {
-  color: var(--main-font-color);
-}
-
-#global-header-center nav button a {
-  padding: inherit;
-}
-
-#global-header-end {
-  justify-self: flex-end;
-}
-
-#global-header-end div button {
-  height: inherit;
-  width: auto;
-  position: relative;
-  padding: 0.4rem;
-  margin: 0rem 0.25rem;
-  display: inline-block;
-  color: var(--main-font-color);
-  background-color: var(--secundary-font-color);
-  border: none;
-  border-radius: 50%;
-}
-
-#global-header-end div button:hover {
-  border: 2px solid white;
-}
-
-#global-header-end div button i {
-  padding: 2px;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-/*Classes*/
-.font-logo {
-  color: inherit;
+.header__logo {
   font-size: 1.5rem;
-  font-weight: bold;
+
+  font-weight: 700;
+
+  color: var(--color-text);
+
+  white-space: nowrap;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+.header__nav {
+  display: flex;
+
+  gap: 1.5rem;
+
+  align-items: center;
+}
+
+.header__nav a {
+  color: var(--color-text-muted);
+
+  font-size: 1rem;
+
+  position: relative;
+
+  padding: 0.5rem 0;
+
+  transition: 0.3s ease;
+}
+
+.header__nav a:hover {
+  color: var(--color-text);
+}
+
+/* underline animation */
+.header__nav a::after {
+  content: "";
+
+  position: absolute;
+
+  left: 0;
+
+  bottom: 0;
+
+  height: 2px;
+
+  width: 0;
+
+  background: var(--color-accent);
+
+  transition: 0.3s ease;
+}
+
+.header__nav a:hover::after {
+  width: 100%;
+}
+
+/* =========================
+   SOCIAL ICONS
+========================= */
+
+.header__social {
+  display: flex;
+
+  gap: 0.5rem;
+}
+
+.header__social a {
+  width: 2.5rem;
+
+  height: 2.5rem;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  border-radius: 50%;
+
+  background: rgba(255, 255, 255, 0.1);
+
+  transition: 0.3s ease;
+}
+
+.header__social a:hover {
+  background: var(--color-accent);
+
+  transform: translateY(-2px);
+}
+
+.header__social i {
+  font-size: 1.2rem;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+  .header {
+    flex-wrap: wrap;
+
+    height: auto;
+
+    gap: 1rem;
+
+    padding: 1rem;
+  }
+
+  .header__nav {
+    order: 3;
+
+    width: 100%;
+
+    justify-content: center;
+
+    flex-wrap: wrap;
+  }
 }

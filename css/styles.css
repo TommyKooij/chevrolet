@@ -4,54 +4,66 @@
   box-sizing: border-box;
 }
 
-body {
-  min-height: max-content;
-  min-width: fit-content;
+html {
+  font-size: 16px;
+  scroll-behavior: smooth;
 }
 
-button:hover {
-  cursor: pointer;
+:root {
+  --color-primary: #2f2a72;
+  --color-secondary: #ffb100;
+  --color-accent: #dc143c;
+
+  --color-text: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.7);
+
+  --radius: 1rem;
+
+  --shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+  --container-width: 1400px;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--color-text);
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
 }
 
 a {
   color: inherit;
-  font-style: normal;
   text-decoration: none;
+  transition: 0.3s ease;
 }
 
-:root {
-  font-size: 18px;
-  font-family: Arial, Helvetica, sans-serif;
-  --main-font-color: white;
-  --secundary-font-color: rgba(255, 255, 255, 0.5);
-  --main-accent-color: crimson;
-  --main-background-color: darkslateblue;
-  --secundary-background-color: orange;
+button {
+  cursor: pointer;
+  font: inherit;
+  transition: 0.3s ease;
 }
 
-/*IDs*/
-#body-container {
-  height: inherit;
-  min-height: max-content;
-  width: 100%;
-  min-width: fit-content;
-  display: block;
-  background-image: linear-gradient(
-    140deg,
-    var(--main-background-color) 55%,
-    var(--secundary-background-color) 55%,
-    var(--secundary-background-color) 62%,
-    var(--main-background-color) 62%,
-    var(--main-background-color) 65%,
-    var(--secundary-background-color) 65%,
-    var(--secundary-background-color) 72%,
-    var(--main-background-color) 72%
-  );
+.container {
+  width: min(1400px, 90%);
+  margin: 0 auto;
+}
+
+.card {
+  padding: 2rem;
+  border-radius: var(--radius);
+  background: white;
+  box-shadow: var(--shadow);
 }
 
 /*Classes*/
 .accent {
-  color: var(--main-accent-color);
+  color: var(--color-accent);
 }
 
 .bi {
@@ -59,41 +71,40 @@ a {
 }
 
 .font-normal {
-  color: var(--main-font-color);
   font-size: 1rem;
-  font-weight: normal;
-  font-style: normal;
-  text-decoration: none;
-}
-
-.font-large {
-  color: var(--main-font-color);
-  font-size: 3rem;
-  font-weight: normal;
-  font-style: normal;
-  text-decoration: none;
-}
-
-.font-bold {
-  color: var(--main-font-color);
-  font-size: inherit;
-  font-weight: bold;
-  font-style: normal;
-  text-decoration: none;
 }
 
 .font-small {
-  color: var(--main-font-color);
   font-size: 0.9rem;
-  font-weight: normal;
-  font-style: normal;
-  text-decoration: none;
+}
+
+.font-bold {
+  font-weight: 700;
+}
+
+.font-large {
+  font-size: clamp(1.8rem, 3vw, 3rem);
 }
 
 .font-title {
-  color: var(--main-font-color);
-  font-size: 5rem;
-  font-weight: bolder;
-  font-style: normal;
-  text-decoration: none;
+  font-size: clamp(2.5rem, 5vw, 5rem);
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+/*IDs*/
+#body-container {
+  min-height: 100vh;
+
+  background-image: linear-gradient(
+    140deg,
+    var(--color-primary) 55%,
+    var(--color-secondary) 55%,
+    var(--color-secondary) 62%,
+    var(--color-primary) 62%,
+    var(--color-primary) 65%,
+    var(--color-secondary) 65%,
+    var(--color-secondary) 72%,
+    var(--color-primary) 72%
+  );
 }
